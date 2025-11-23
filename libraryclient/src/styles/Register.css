@@ -1,0 +1,110 @@
+/* src/styles/Register.css */
+
+.register-container {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(120deg, #3f51b5 0%, #5c6bc0 100%);
+  padding: 40px 20px;
+  box-sizing: border-box;
+}
+
+.register-form {
+  width: 380px;
+  max-width: 92%;
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 28px 24px;
+  box-shadow: 0 8px 30px rgba(10, 20, 50, 0.18);
+  box-sizing: border-box;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.register-form:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 18px 50px rgba(10, 20, 50, 0.22);
+}
+
+.register-form h2 {
+  margin: 0 0 14px 0;
+  color: #2c387e;
+  font-size: 22px;
+  text-align: center;
+  letter-spacing: 0.2px;
+}
+
+.register-form input {
+  width: 100%;
+  padding: 12px 14px;
+  margin: 10px 0;
+  border-radius: 10px;
+  border: 1px solid #e0e6f8;
+  font-size: 15px;
+  outline: none;
+  box-sizing: border-box;
+  transition: border-color 0.18s ease, box-shadow 0.18s ease;
+  background: #fbfbff;
+}
+
+.register-form input::placeholder {
+  color: #9aa3d1;
+}
+
+.register-form input:focus {
+  border-color: #3f51b5;
+  box-shadow: 0 6px 18px rgba(63,81,181,0.08);
+}
+
+.register-form .two-col {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.register-form button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 12px;
+  border-radius: 10px;
+  border: none;
+  font-size: 16px;
+  cursor: pointer;
+  color: #fff;
+  background: linear-gradient(90deg,#4a148c,#7b1fa2);
+  box-shadow: 0 6px 20px rgba(123,31,162,0.18);
+  transition: transform 0.15s ease, opacity 0.15s ease;
+}
+
+.register-form button:hover {
+  transform: translateY(-2px);
+  opacity: 0.95;
+}
+
+.register-form .note {
+  margin-top: 12px;
+  font-size: 13px;
+  color: #53608a;
+  text-align: center;
+}
+
+.register-form .note a {
+  color: #3f51b5;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+@media (max-width: 420px) {
+  .register-form {
+    padding: 20px;
+    border-radius: 12px;
+  }
+
+  .register-form h2 {
+    font-size: 20px;
+  }
+
+  .register-form .two-col {
+    grid-template-columns: 1fr;
+  }
+}

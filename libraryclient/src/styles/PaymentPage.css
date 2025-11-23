@@ -1,0 +1,38 @@
+.payment-page {
+  max-width: 500px;
+  margin: 40px auto;
+  padding: 24px;
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.payment-page h2 {
+  margin-bottom: 20px;
+  color: #3f51b5;
+}
+
+.payment-page p {
+  font-size: 16px;
+  margin: 10px 0;
+  color: #444;
+}
+
+.payment-page button {
+  margin-top: 20px;
+  padding: 14px 22px;
+  font-size: 16px;
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(90deg, #4a148c, #7b1fa2);
+  color: white;
+  cursor: pointer;
+  transition: transform 0.2s, opacity 0.2s;
+}
+
+.payment-page button:hover {
+  transform: translateY(-2px);
+  opacity: 0.95;
+}
+

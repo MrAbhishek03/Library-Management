@@ -1,0 +1,62 @@
+.login-container {
+  display: flex;
+  height: 100vh;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(120deg, #3f51b5, #5c6bc0);
+}
+
+.bag {
+  width: 320px;
+  height: 400px;
+  background: url("https://cdn-icons-png.flaticon.com/512/3075/3075977.png")
+    no-repeat center/contain;
+  position: relative;
+}
+
+.bag-open {
+  position: absolute;
+  bottom: 40px;
+  width: 100%;
+  text-align: center;
+}
+
+.login-form {
+  background: white;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0px 5px 20px rgba(0,0,0,0.2);
+}
+
+.login-form h2 {
+  margin-bottom: 15px;
+  color: #3f51b5;
+}
+
+.login-form input {
+  width: 90%;
+  padding: 10px;
+  margin: 10px 0;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.login-form button {
+  width: 100%;
+  padding: 10px;
+  background: #3f51b5;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.login-form button:hover {
+  background: #283593;
+}
+
+.login-form p {
+  margin-top: 10px;
+}
